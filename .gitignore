@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.github/modernize/
+public/images/berry.jpg
+public/images/brownie.jpg
+public/images/cakeSlice.jpg
+public/images/donut.jpg
+public/images/hero.jpg
+public/images/latte.jpg
+public/images/pastry.jpg
+public/images/pizza.jpg
+public/images/pizzaTwo.jpg
+.DS_Store
+Thumbs.db
