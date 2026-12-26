@@ -2,6 +2,12 @@
 
 A playful, cake-only bakery storefront built with React, Vite, Tailwind CSS, Framer Motion, and GSAP.
 
+## See it in action
+
+[Watch the real site walkthrough](https://raw.githubusercontent.com/ayushii56/sugar-bloom/main/demo/sugar-bloom-walkthrough.webm)
+
+![Sugar Bloom homepage](demo/sugar-bloom-homepage.png)
+
 ## Features
 
 - Animated cake shop landing page and cake lookbook
