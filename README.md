@@ -29,3 +29,7 @@ Create a production build with:
 ```bash
 npm run build
 ```
+
+## Author
+
+A Pandey
